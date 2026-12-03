@@ -86,7 +86,7 @@ runner still reports eight entries, seven substantive tests plus its helper.
 
 ## Limitations
 
-Everything here is a small synthetic classification fixture: real distillation runs over language-model logits, uses much larger capacity gaps, and often drops the hard-label term entirely. The transferable mechanics are the measured ones: the temperature-scaled combined loss with its exact gradient, the per-sample regularization signature (train-accuracy gap), and the matched control arms that bound the between-arm comparisons. One honest caveat: the fixture's distillation gain, while consistent and gated, is a few accuracy points - it demonstrates the effect on this fixture, not a production-scale win.
+Everything here is a small synthetic classification fixture: real distillation runs over language-model logits, uses much larger capacity gaps, and often drops the hard-label term entirely. The transferable mechanics are the measured ones: the temperature-scaled combined loss with its exact gradient, the per-sample regularization signature (train-accuracy gap), and the matched control arms that bound the between-arm comparisons. One honest caveat: the fixture's distillation gain, while consistent and gated, is a few accuracy points - it shows the effect on this fixture, not a production-scale win.
 
 ## License
 
